@@ -1,2 +1,2 @@
 # bruno_ada
-Repositório para trabalho final da disciplina Lógica de Programação em Python.
+Repositório para trabalho final da disciplina Técnicas de Programação I (PY)
